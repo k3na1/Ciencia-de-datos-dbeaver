@@ -1,0 +1,42 @@
+# Here you can define all your datasets by using simple YAML syntax.
+#
+# Documentation for this file format can be found in "The Data Catalog"
+# Link: https://docs.kedro.org/en/stable/catalog-data/introduction/#data-catalog
+
+_sqlite: &sqlite_local
+  con: "sqlite:///C:/Users/W608-PCXX/Documents/ciencia/analisis-equipos-football/data/01_raw/database.sqlite"
+
+country:
+  type: pandas.SQLTableDataSet
+  table_name: Country
+  credentials: sqlite_local
+
+league:
+  type: pandas.SQLTableDataSet
+  table_name: League
+  credentials: sqlite_local
+
+match:
+  type: pandas.SQLTableDataSet
+  table_name: Match
+  credentials: sqlite_local
+
+player:
+  type: pandas.SQLTableDataSet
+  table_name: Player
+  credentials: sqlite_local
+
+player_attributes:
+  type: pandas.SQLTableDataSet
+  table_name: Player_Attributes
+  credentials: sqlite_local
+
+team:
+  type: pandas.SQLTableDataSet
+  table_name: Team
+  credentials: sqlite_local
+
+team_Attributes:
+  type: pandas.SQLTableDataSet
+  table_name: Team_Attributes
+  credentials: sqlite_local
